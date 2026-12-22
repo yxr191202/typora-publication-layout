@@ -1,0 +1,152 @@
+:root {
+  color-scheme: light dark;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  color: var(--typora-foreground, #262d34);
+  background: var(--typora-panel, #f1f4f8);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100dvh;
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.controls {
+  display: grid;
+  gap: 10px;
+  padding: 12px;
+  background: var(--typora-background, #fff);
+  border-bottom: 1px solid var(--typora-border, #dce3eb);
+  font-size: 13px;
+}
+
+.settings,
+.platforms,
+.theme-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.settings {
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.platforms {
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--typora-border, #dce3eb);
+  border-radius: 8px;
+  background: var(--typora-panel, #f1f4f8);
+}
+
+.theme-picker {
+  gap: 6px;
+}
+
+button,
+select {
+  min-height: 30px;
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.platforms button {
+  padding: 4px 9px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+}
+
+.platforms button[aria-pressed="true"] {
+  border-color: var(--typora-border, #dce3eb);
+  background: var(--typora-background, #fff);
+  font-weight: 650;
+}
+
+select {
+  max-width: 100%;
+  padding: 4px 6px;
+  border: 1px solid var(--typora-border, #dce3eb);
+  border-radius: 6px;
+  background: var(--typora-background, #fff);
+}
+
+.copy {
+  min-height: 35px;
+  padding: 6px;
+  border: 0;
+  border-radius: 7px;
+  background: #285c83;
+  color: #fff;
+  font-weight: 650;
+}
+
+.copy:disabled {
+  opacity: 0.54;
+  cursor: default;
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--typora-accent, #0a65ab);
+  outline-offset: 2px;
+}
+
+.status {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.status[data-error] {
+  color: light-dark(#a12d22, #ffa698);
+}
+
+.preview-scroll {
+  min-width: 0;
+  overflow: auto;
+  padding: 12px;
+}
+
+.preview {
+  max-width: 680px;
+  min-height: 120px;
+  margin: 0 auto;
+  padding: 16px clamp(12px, 4vw, 28px);
+  border: 1px solid #e0e6ee;
+  border-radius: 8px;
+  background: #fff;
+  color: #20252b;
+  color-scheme: light;
+}
+
+.empty {
+  margin: 42px 8px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.clipboard-input {
+  position: fixed;
+  inset: 0 auto auto 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}

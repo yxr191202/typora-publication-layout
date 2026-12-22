@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>发布排版</title>
+  <link rel="stylesheet" href="panel.css">
+  <script src="__typora/view.js"></script>
+  <script src="panel.js" defer></script>
+</head>
+<body>
+  <header class="controls">
+    <div class="settings">
+      <div class="platforms" role="group" aria-label="目标平台">
+        <button type="button" data-platform="wechat" aria-pressed="true">公众号</button>
+        <button type="button" data-platform="zhihu" aria-pressed="false">知乎</button>
+      </div>
+      <label class="theme-picker">主题 <select id="theme"></select></label>
+    </div>
+    <button type="button" class="copy" id="copy" disabled>复制到公众号</button>
+    <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+    <p id="images" class="status" hidden></p>
+  </header>
+  <main class="preview-scroll" id="scroll">
+    <p id="empty" class="empty">正在读取当前文档…</p>
+    <div id="preview" class="preview" aria-label="文章预览" hidden></div>
+  </main>
+</body>
+</html>
