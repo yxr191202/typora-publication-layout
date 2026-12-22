@@ -1,0 +1,21 @@
+{
+  "name": "typora-publication-layout",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "markdown-it": "15.2.0",
+    "markdown-it-footnote": "4.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
