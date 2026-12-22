@@ -4,6 +4,8 @@
 
 在 Typora 右侧实时预览当前 Markdown，切换文章主题，并将排版复制到微信公众号或知乎的富文本编辑器。
 
+![Typora 左侧编辑 Markdown，右侧显示知乎红绯主题的实时预览](docs/images/publication-layout-preview.png)
+
 ## 安装与使用
 
 1. 使用 Typora 2.0.0-beta5 或更新的 Typora 2 版本。在 **设置 → 扩展 → 从文件安装** 中选择 [v0.1.2 安装包](https://github.com/yxr191202/typora-publication-layout/releases/download/v0.1.2/typora-publication-layout-0.1.2.typora-extension)，确认安装。

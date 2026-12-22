@@ -4,6 +4,8 @@
 
 Preview the current Markdown document in Typora’s right sidebar, switch article themes, and copy formatted content into the WeChat Official Accounts or Zhihu rich-text editor.
 
+![Markdown editing on the left and a live Zhihu preview using the 红绯 theme on the right](docs/images/publication-layout-preview.png)
+
 ## Installation and use
 
 1. Use Typora 2.0.0-beta5 or a later Typora 2 version. Download the [v0.1.2 extension package](https://github.com/yxr191202/typora-publication-layout/releases/download/v0.1.2/typora-publication-layout-0.1.2.typora-extension), then select it under **Settings → Extensions → Install from File**.
