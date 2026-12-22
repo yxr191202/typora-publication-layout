@@ -1,0 +1,22 @@
+{
+  "id": "local.publication-layout",
+  "name": "发布排版",
+  "version": "0.1.2",
+  "description": "实时预览当前 Markdown，切换文章主题，一键复制到微信公众号或知乎。",
+  "author": "Publication Layout contributors",
+  "repository": "https://github.com/yxr191202/typora-publication-layout",
+  "engines": { "typora": ">=2.0.0-beta5" },
+  "tags": ["Writing", "Detail View"],
+  "permissions": { "document": "read" },
+  "contributes": {
+    "detailViews": [
+      {
+        "id": "preview",
+        "title": "发布排版",
+        "icon": "image-play",
+        "sfSymbol": "doc.richtext",
+        "entry": "panel.html"
+      }
+    ]
+  }
+}
