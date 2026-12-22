@@ -1,5 +1,7 @@
 # Typora 发布排版
 
+**简体中文** · [English](README.en.md)
+
 在 Typora 右侧实时预览当前 Markdown，切换文章主题，并将排版复制到微信公众号或知乎的富文本编辑器。
 
 ## 安装与使用
@@ -34,4 +36,4 @@ npm test
 npm run package
 ```
 
-输出位于 `dist/`。开发时可在 Typora 中从 `dist/local.publication-layout/` 安装解包版，每次构建后通过扩展设置重新加载。
+安装包为 `dist/typora-publication-layout-0.1.2.typora-extension`。开发时可在 Typora 中从 `dist/local.publication-layout/` 安装解包版，每次构建后通过扩展设置重新加载。
